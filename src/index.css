@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+form {
+  width: 280px;
+  margin: auto;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  height: 35px;
+  padding: 6px 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+form button {
+  padding: 0 12px;
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background-color: #0097a7;
+}
+
+.outerdiv {
+  width: 280px;
+  margin: auto;
+  background-color: #ffffff0a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+.outerdiv ul {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+}
+
+.outerdiv ul li {
+  background-color: #1f1f1f;
+  color: #ffffff;
+  padding: 12px 16px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.outerdiv ul li:hover {
+  background-color: #333;
+}
+
+.outerdiv ul li span {
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  cursor: pointer;
+  color: #ff4d4d;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.outerdiv ul li span:hover {
+  color: #ff1a1a;
+}
+
+.completetodo {
+  text-decoration: line-through;
+  color: #000;
+  background-color: #ffeb3b;
+}
